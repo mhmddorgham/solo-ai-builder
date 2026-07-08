@@ -1,0 +1,6 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Claude Code per-machine settings (don't share these)
+.claude/settings.local.json
